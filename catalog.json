@@ -1,4 +1,94 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "name": "cc-safety-net",
+      "displayName": "Safety Net",
+      "summary": "Blocks destructive Git and filesystem commands and sensitive-file access before Dim runs a tool.",
+      "license": "MIT",
+      "upstream": {
+        "url": "https://github.com/kenryu42/cc-safety-net",
+        "author": {
+          "name": "kenryu42",
+          "url": "https://github.com/kenryu42"
+        }
+      },
+      "source": {
+        "kind": "fork",
+        "url": "https://github.com/dim-community/cc-safety-net.git",
+        "ref": "v2.12.7-dim.1",
+        "commit": "6e30c5db07fdab85d130665dbe35ee8e6655fae5",
+        "format": "native",
+        "multiHost": true
+      },
+      "maintainer": {
+        "kind": "community",
+        "name": "dim-community",
+        "url": "https://github.com/dim-community/cc-safety-net/issues"
+      },
+      "surface": "stable",
+      "kinds": [
+        "hooks",
+        "skills"
+      ],
+      "clients": [
+        "tui",
+        "web",
+        "desktop"
+      ],
+      "disclosure": {
+        "externalNetwork": false,
+        "requiresAccountOrPaid": false,
+        "outOfWorkspaceAccess": false,
+        "telemetry": "none",
+        "notes": "Runs local Node PreToolUse hook commands via the bundled upstream CLI; no network calls."
+      },
+      "status": "active",
+      "installCommand": "dimcode plugin install https://github.com/dim-community/cc-safety-net.git --ref v2.12.7-dim.1 --format native"
+    },
+    {
+      "name": "dsh-chrome-use",
+      "displayName": "Chrome Use",
+      "summary": "Controls and inspects local Google Chrome tabs from Dim via a bundled stdio MCP server.",
+      "license": "MIT",
+      "upstream": {
+        "url": "https://github.com/tao1020/dsh-chrome-use",
+        "author": {
+          "name": "tao1020",
+          "url": "https://github.com/tao1020"
+        }
+      },
+      "source": {
+        "kind": "fork",
+        "url": "https://github.com/dim-community/dsh-chrome-use.git",
+        "ref": "v0.34.1-dim.1",
+        "commit": "937d188444a241785291bcead3d51ddb921347d0",
+        "format": "native",
+        "multiHost": false
+      },
+      "maintainer": {
+        "kind": "community",
+        "name": "dim-community",
+        "url": "https://github.com/dim-community/dsh-chrome-use/issues"
+      },
+      "surface": "stable",
+      "kinds": [
+        "mcp"
+      ],
+      "clients": [
+        "tui",
+        "web",
+        "desktop"
+      ],
+      "disclosure": {
+        "externalNetwork": false,
+        "requiresAccountOrPaid": false,
+        "outOfWorkspaceAccess": true,
+        "telemetry": "none",
+        "notes": "Connects to local Google Chrome via companion extension/bridge and stores local state under ~/.dsh/dsh-chrome-use."
+      },
+      "status": "active",
+      "installCommand": "dimcode plugin install https://github.com/dim-community/dsh-chrome-use.git --ref v0.34.1-dim.1"
+    }
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "name": "cc-safety-net",
+  "displayName": "Safety Net",
+  "summary": "Blocks destructive Git and filesystem commands and sensitive-file access before Dim runs a tool.",
+  "license": "MIT",
+  "upstream": {
+    "url": "https://github.com/kenryu42/cc-safety-net",
+    "author": {
+      "name": "kenryu42",
+      "url": "https://github.com/kenryu42"
+    }
+  },
+  "source": {
+    "kind": "fork",
+    "url": "https://github.com/dim-community/cc-safety-net.git",
+    "ref": "v2.12.7-dim.1",
+    "commit": "6e30c5db07fdab85d130665dbe35ee8e6655fae5",
+    "format": "native",
+    "multiHost": true
+  },
+  "maintainer": {
+    "kind": "community",
+    "name": "dim-community",
+    "url": "https://github.com/dim-community/cc-safety-net/issues"
+  },
+  "surface": "stable",
+  "kinds": ["hooks", "skills"],
+  "clients": ["tui", "web", "desktop"],
+  "disclosure": {
+    "externalNetwork": false,
+    "requiresAccountOrPaid": false,
+    "outOfWorkspaceAccess": false,
+    "telemetry": "none",
+    "notes": "Runs local Node PreToolUse hook commands via the bundled upstream CLI; no network calls."
+  },
+  "status": "active"
+}
