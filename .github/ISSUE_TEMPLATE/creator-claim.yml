@@ -1,0 +1,38 @@
+name: Creator Claim
+description: Original creator claiming a catalog entry to switch its source directly to the upstream repository
+title: "[Claim] <plugin-name>"
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form if you are the original author or maintainer of a listed plugin and want to switch the catalog entry from a community fork directly to your upstream repository (or request removal of an unofficial listing).
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Plugin name
+      description: Exact catalog entry name (`plugins/<name>.json`)
+      placeholder: example-plugin
+    validations:
+      required: true
+  - type: input
+    id: upstream_url
+    attributes:
+      label: Upstream repository URL
+      placeholder: https://github.com/OWNER/REPO
+    validations:
+      required: true
+  - type: input
+    id: tag_ref
+    attributes:
+      label: Release tag containing dim-plugin.json (if switching source)
+      placeholder: v1.2.0
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Request details
+      description: State whether you want to claim and point the catalog to your upstream tag, or have the listing removed.
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: Community Adoption
+description: Volunteer to adopt maintenance of an inactive or fork-maintained plugin entry
+title: "[Adopt] <plugin-name>"
+labels: ["adoption"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to adopt maintenance of an existing fork-maintained catalog entry while preserving the original creator's license, copyright, and `upstream.author` attribution.
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Plugin name
+      placeholder: example-plugin
+    validations:
+      required: true
+  - type: input
+    id: maintainer_handle
+    attributes:
+      label: New maintainer GitHub handle or organization
+      placeholder: "@handle"
+    validations:
+      required: true
+  - type: textarea
+    id: maintenance_plan
+    attributes:
+      label: Maintenance commitment
+      description: Briefly describe how you will track upstream fixes, respond to Dim-specific issues, and keep CI green.
+    validations:
+      required: true

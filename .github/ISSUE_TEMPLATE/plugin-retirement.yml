@@ -1,0 +1,29 @@
+name: Plugin Retirement
+description: Propose moving a catalog entry through deprecated -> disabled -> removed
+title: "[Retire] <plugin-name>"
+labels: ["retirement"]
+body:
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Plugin name
+      placeholder: example-plugin
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Target retirement stage
+      options:
+        - deprecated (usable, warning + replacement guidance)
+        - disabled (blocks fresh installation, preserves migration notes)
+        - removed (prune entry after grace period)
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason and migration guidance
+      description: Explain why the entry should advance (superseded natively, upstream archived, unmaintained, security issue) and link any replacement.
+    validations:
+      required: true
